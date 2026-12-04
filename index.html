@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#fdf8ee"><meta name="format-detection" content="telephone=no">
 <title>Rhythm: a tiny first step for ADHD task initiation</title>
 <meta name="description" content="Rhythm helps you get unstuck, build momentum and get back on track, one manageable step at a time. In development. Founding spots: $14.99, refundable pre-order.">
 <meta property="og:title" content="Rhythm: start the task you keep avoiding">
@@ -7,10 +7,12 @@
 <meta property="og:url" content="https://rhythmadhd.com/">
 <style>
 :root{--ink:#14391f;--bg:#fdf8ee;--gd:#2a7a37;--gd2:#1f6a2f;--forest:#1e5a2e;--mut:#4a5a4d;--yl:#f7d94c;--yl2:#fdf1b0;--mint:#e9f5dc;--card:#fff;--sh:0 8px 28px rgba(40,70,40,.10)}
-*{box-sizing:border-box}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}body{overflow-x:clip}a,button,summary,.btn{touch-action:manipulation}
+.nav .w{padding-top:env(safe-area-inset-top)}footer{padding-bottom:calc(40px + env(safe-area-inset-bottom))!important}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{margin:0;font:18px/1.55 "Nunito","Avenir Next",ui-rounded,system-ui,sans-serif;color:var(--ink);background:var(--bg)}
-.w{max-width:1120px;margin:auto;padding:0 24px}
+.w{max-width:1120px;margin:auto;padding:0 max(24px,env(safe-area-inset-right)) 0 max(24px,env(safe-area-inset-left))}
 a{color:var(--gd)}
 img,video{display:block;max-width:100%;height:auto}
 a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
@@ -96,14 +98,15 @@ footer{padding:8px 0 40px;font-size:.9rem;color:var(--mut);text-align:center}
 @media(max-width:900px){
 .nav ul{display:none}.nav .w{justify-content:space-between}
 .hero-g{grid-template-columns:1fr}.hero-art{order:-1;width:min(58%,240px);margin-left:34%}
-.note-card{font-size:.95rem;padding:10px 14px;right:-30px}
+.note-card{font-size:.9rem;padding:9px 12px;right:-4px;top:-2px}
 .cards{grid-template-columns:1fr}
 .ob{grid-template-columns:1fr;background:linear-gradient(180deg,#3a7d36,var(--forest) 40%)}
-.ob-art{padding:20px 0 0}.ob-art img{width:150px}.ob-brain{width:70px;right:-14px}
+.ob-art{padding:20px 0 0}.ob-art img{width:150px}.ob-brain{width:64px;top:16px;right:calc(50% - 130px)}
 .ob-mid{border:0;border-top:1px solid rgba(255,255,255,.22);border-bottom:1px solid rgba(255,255,255,.22);margin:0;text-align:center}
 .price{justify-content:center;font-size:3.4rem;padding-left:0!important}.ob-mid>.badge{margin:0 auto 14px}
 .btn.lg{width:100%;padding:16px 20px;font-size:1.15rem}}
-@media(max-width:560px){body{font-size:17px}.w{padding:0 18px}.nav .btn.sm{padding:8px 9px;font-size:.66rem}.nav .w{gap:8px}.logo{font-size:1rem;gap:5px}.logo svg{width:28px}.logo{font-size:1.3rem}.cta-row .btn{width:100%}.playbtn span{width:64px;height:64px}.trust{flex-direction:column}.frame{padding:6px;border-radius:22px}.frame video,.playbtn{border-radius:17px}.playbtn{inset:6px}}
+@media(max-width:560px){body{font-size:17px}.w{padding:0 18px}.nav .w{gap:10px}.nav .btn.sm{white-space:normal;text-align:center;line-height:1.15;padding:6px 14px;font-size:.78rem;min-height:44px;flex:0 1 auto;max-width:190px}.w{padding-left:max(18px,env(safe-area-inset-left));padding-right:max(18px,env(safe-area-inset-right))}iframe{min-height:900px}.nav .w{gap:8px}.logo{font-size:1rem;gap:5px}.logo svg{width:28px}.logo{font-size:1.3rem}.cta-row .btn{width:100%}.playbtn span{width:64px;height:64px}.trust{flex-direction:column}.frame{padding:6px;border-radius:22px}.frame video,.playbtn{border-radius:17px}.playbtn{inset:6px}}
+@media(hover:none){.btn:hover,.ob:hover{transform:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 </style>
 <script>
