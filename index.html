@@ -180,6 +180,7 @@ posthog.init('phc_uDswMexbDB7XD7rbx2wLsm2iBrQTVrXkSUUWv8jjC59Y',{api_host:'https
 
 <footer><div class="w">Contact: <a href="mailto:rhythmadhdapp@gmail.com">rhythmadhdapp@gmail.com</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a></div></footer>
 <script>
+document.addEventListener('toggle',function(e){var d=e.target;if(d.tagName==='DETAILS'&&d.open&&d.closest('#faq')&&window.posthog)posthog.capture('faq_opened',{question:d.querySelector('summary').textContent.trim().slice(0,80)})},true);
 // data-evt hooks are DIAGNOSTICS ONLY (click counts). NOT the success metric.
 // Success = verified Dodo payment, measured server-side later.
 document.addEventListener('click',function(e){var a=e.target.closest('[data-evt]');if(!a)return;var n=a.dataset.evt;
