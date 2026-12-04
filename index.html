@@ -126,4 +126,5 @@ posthog.init('phc_uDswMexbDB7XD7rbx2wLsm2iBrQTVrXkSUUWv8jjC59Y',{api_host:'https
 document.addEventListener('click',function(e){var a=e.target.closest('[data-evt]');if(!a)return;var n=a.dataset.evt;
 (window.dataLayer=window.dataLayer||[]).push({event:n});
 if(window.posthog)posthog.capture(n,{button_label:a.textContent.trim().slice(0,60),href:a.getAttribute('href')});if(window.plausible)plausible(n);if(window.gtag)gtag('event',n)});
+var o=document.getElementById('offer');if(o&&window.IntersectionObserver){new IntersectionObserver(function(e,i){if(e[0].isIntersecting){window.posthog&&posthog.capture('pricing_viewed');i.disconnect()}},{threshold:.3}).observe(o)}
 </script></body></html>
