@@ -64,7 +64,12 @@ section{padding:var(--s4) 0 32px}section.hero{padding:32px 0 var(--s4)}
 .price{font-size:3.4rem}
 .offer{padding:var(--s3) 20px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
-</style></head><body>
+</style><script>
+/* PostHog: replace phc_uDswMexbDB7XD7rbx2wLsm2iBrQTVrXkSUUWv8jjC59Y with the project key */
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once unregister identify reset opt_in_capturing opt_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init('phc_uDswMexbDB7XD7rbx2wLsm2iBrQTVrXkSUUWv8jjC59Y',{api_host:'https://us.i.posthog.com',person_profiles:'identified_only',respect_dnt:true,session_recording:{maskAllInputs:true}});
+</script>
+</head><body>
 
 <!-- 1 Hero -->
 <section class="hero"><div class="w hero-g"><div>
@@ -120,5 +125,5 @@ section{padding:var(--s4) 0 32px}section.hero{padding:32px 0 var(--s4)}
 // Success = verified Dodo payment, measured server-side later. No analytics installed; forwards only if one exists.
 document.addEventListener('click',function(e){var a=e.target.closest('[data-evt]');if(!a)return;var n=a.dataset.evt;
 (window.dataLayer=window.dataLayer||[]).push({event:n});
-if(window.plausible)plausible(n);if(window.gtag)gtag('event',n)});
+if(window.posthog)posthog.capture(n,{button_label:a.textContent.trim().slice(0,60),href:a.getAttribute('href')});if(window.plausible)plausible(n);if(window.gtag)gtag('event',n)});
 </script></body></html>
